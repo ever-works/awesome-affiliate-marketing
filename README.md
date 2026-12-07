@@ -8,7 +8,7 @@ A curated directory of affiliate, referral and partner-program software for SaaS
 - [E-commerce Affiliate Apps (2)](#e-commerce-affiliate-apps)
 - [Open Source (4)](#open-source)
 - [Partner Relationship Management (3)](#partner-relationship-management)
-- [Referral Programs (4)](#referral-programs)
+- [Referral Programs (5)](#referral-programs)
 - [SaaS Affiliate Software (7)](#saas-affiliate-software)
 
 
@@ -41,6 +41,7 @@ A curated directory of affiliate, referral and partner-program software for SaaS
 
 - [Friendbuy](https://www.friendbuy.com/) - Referral and loyalty platform for consumer brands, offering customizable referral programs and A/B testing. It integrates with e-commerce and subscription services. Paid enterprise plans. ([Read more](/details/friendbuy.md)) `Referral` `Loyalty` `E-commerce` `Enterprise` `Paid`
 - [GrowSurf](https://growsurf.com/) - Referral software for SaaS and tech startups to run customer referral programs. It offers automated reward fulfillment, referral tracking, and API integrations. Paid plans with a free trial. ([Read more](/details/growsurf.md)) `SaaS` `Referral` `API` `Paid`
+- [PLG OS](https://www.plgos.com/) - Product-led growth toolkit for SaaS with referral programs and rewards, plus in-app onboarding, surveys and gamification, installed as React embeds or via API. Free to start. ([Read more](/details/plg-os.md)) `SaaS` `Referral` `API` `Freemium`
 - [ReferralCandy](https://referralcandy.com/) - Referral marketing software for e-commerce stores, automating customer referral rewards and fraud detection. It integrates with Shopify, WooCommerce, and BigCommerce. Paid monthly subscription. ([Read more](/details/referralcandy.md)) `E-commerce` `Shopify` `Referral` `Paid`
 - [Viral Loops](https://viral-loops.com/) - Referral and viral marketing platform for startups and e-commerce, offering pre-built campaign templates like milestone and leaderboard referrals. It includes referral tracking and reward automation. Paid subscription. ([Read more](/details/viral-loops.md)) `Referral` `Viral Marketing` `E-commerce` `Paid`
 
